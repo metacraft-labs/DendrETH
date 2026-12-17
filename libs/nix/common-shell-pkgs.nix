@@ -38,7 +38,11 @@ in
 
     (
       pkgs.writeShellScriptBin "circom" ''
-        ${metacraft-labs.circom}/bin/circom -l "$CIRCOM_LIB" "$@"
+        # $CIRCOM_LIB is circomlib's circuits directory. Upstream
+        # circom-pairing includes that library as ../node_modules/circomlib
+        # from its circuits directory; under yarn's unplugged layout that
+        # path resolves from the unplugged package's node_modules directory.
+        ${metacraft-labs.circom}/bin/circom -l "$CIRCOM_LIB" -l "$(dirname "$(dirname "$CIRCOM_LIB")")" "$@"
       ''
     )
 
