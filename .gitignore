@@ -157,8 +157,9 @@ result
 # Nim
 nimcache/
 
-# Data
-data/
+# Runtime data at the repository root (relay zkey/dat downloads).
+# The leading slash keeps circuit test examples under other data/ directories tracked.
+/data/
 
 # Circom related
 *.ptau
