@@ -32,6 +32,9 @@ test-solidity-beacon-light-client-verifier:
 	cd beacon-light-client/solidity && \
 	yarn hardhat test test/BeaconLightClientReadyProofs.test.ts
 
+test-gitignore-circuit-data:
+	./beacon-light-client/circom/test/check_test_data_gitignore.sh
+
 test-circom-circuits:
 	./beacon-light-client/circom/test/run_snarkit2_tests.sh --force_recompile
 

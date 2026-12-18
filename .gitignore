@@ -157,8 +157,10 @@ result
 # Nim
 nimcache/
 
-# Data
-data/
+# Relay runtime data (zkey/dat downloads, redis-server state) lives only in the
+# repository-root data/. Anchoring the rule keeps circuit test cases under
+# beacon-light-client/circom/test/*/data/ visible to git.
+/data/
 
 # Circom related
 *.ptau
