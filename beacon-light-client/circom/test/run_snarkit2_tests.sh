@@ -2,6 +2,9 @@
 
 DENDRETH_DIR=$(git rev-parse --show-toplevel)
 
+# Newly added cases under test/*/data must stay visible to git.
+"$(dirname "$0")/check_test_data_gitignore.sh" || exit 1
+
 # Check if --force_recompile argument was passed
 if [ "$1" == "--force_recompile" ]; then
   extra_args="--force_recompile"
