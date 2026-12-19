@@ -18,7 +18,7 @@ jobs:
   Linter:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -30,7 +30,7 @@ jobs:
   Build_All:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -55,7 +55,7 @@ jobs:
   Solidity_Validators_Accumulator_Test:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name:
@@ -80,7 +80,7 @@ jobs:
   Nim_Light_Client_Clang_Test:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -92,7 +92,7 @@ jobs:
   Nim_Groth16_Verifier_Tests:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -144,7 +144,7 @@ jobs:
   Run_Circom_Tests:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
 
@@ -157,7 +157,7 @@ jobs:
   Run_Plonky2_Tests:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
 
@@ -170,7 +170,7 @@ jobs:
   Run_Verify_Given_Proof:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -182,7 +182,7 @@ jobs:
   Run_Verify_Given_Proof_ffJS:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -194,7 +194,7 @@ jobs:
   Solidity_Verifier_Tests:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -206,7 +206,7 @@ jobs:
   OneShot_Syncing_Simulation:
     runs-on: [self-hosted, nixos, X64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action
@@ -218,7 +218,7 @@ jobs:
   Bash_Scripts_Building_Circom_Circuits:
     runs-on: [self-hosted, nixos, x86-64-v3]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
       - name: Use local my-action

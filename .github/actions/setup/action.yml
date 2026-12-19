@@ -5,7 +5,7 @@ runs:
   using: 'composite'
   steps:
     - name: Setup Nix
-      uses: metacraft-labs/devops-modules/.github/setup-nix@dev
+      uses: metacraft-labs/devops-modules/.github/setup-nix@d23a2edd79e82d5812a1a161e88fa3c46dddb00b # dev
       with:
         trusted-public-keys: ${{ vars.TRUSTED_PUBLIC_KEYS }}
         substituters: ${{ vars.SUBSTITUTERS }}
