@@ -6713,7 +6713,7 @@ __metadata:
     ethereum-waffle: "npm:^4.0.7"
     ethers: "npm:^5.7.0"
     hardhat: "npm:^2.22.0"
-    js-yaml: "npm:^4.1.0"
+    js-yaml: "npm:^4.3.3"
     redis: "npm:^4.6.5"
     snarkit2: "git+https://git@github.com/fluidex/snarkit2.git#commit=70142d8bbc5ec79cfa6869205263ff77e8423975"
     snarkjs: "https://github.com/metacraft-labs/snarkjs.git#commit=091ee9c3744c660b0ecd961f9197a8249a8f7d3b"
@@ -10693,6 +10693,17 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.js
   checksum: 10/9e22d80b4d0105b9899135365f746d47466ed53ef4223c529b3c0f7a39907743fdbd3c4379f94f1106f02755b5e90b2faaf84801a891135544e1ea475d1a1379
+  languageName: node
+  linkType: hard
+
+"js-yaml@npm:^4.3.3":
+  version: 4.3.3
+  resolution: "js-yaml@npm:4.3.3"
+  dependencies:
+    argparse: "npm:^2.0.1"
+  bin:
+    js-yaml: bin/js-yaml.js
+  checksum: 10/9ca248ec6f9ca5045a0bf5700945c317cc51c29d0a50fafa87ea2090603ca7203c08a7dfa625d78253d84aec3b5b6702ad1d3eea80a2442a75826c8405f2d150
   languageName: node
   linkType: hard
 
