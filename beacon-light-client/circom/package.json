@@ -23,7 +23,7 @@
     "ethereum-waffle": "^4.0.7",
     "ethers": "^5.7.0",
     "hardhat": "^2.22.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "redis": "^4.6.5",
     "snarkit2": "git+https://git@github.com/fluidex/snarkit2.git#commit=70142d8bbc5ec79cfa6869205263ff77e8423975",
     "snarkjs": "https://github.com/metacraft-labs/snarkjs.git#commit=091ee9c3744c660b0ecd961f9197a8249a8f7d3b",
